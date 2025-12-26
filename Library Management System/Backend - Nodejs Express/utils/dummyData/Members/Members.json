@@ -1,0 +1,162 @@
+[
+  {
+    "MemberName": "Ahmed Hassan",
+    "Email": "ahmed.hassan@example.com",
+    "Phone": "01010000001",
+    "Password": "123456",
+    "IsAdmin": 0,
+    "TotalFine": 0
+  },
+  {
+    "MemberName": "Mohamed Ali",
+    "Email": "mohamed.ali@example.com",
+    "Phone": "01010000002",
+    "Password": "123456",
+    "IsAdmin": 0,
+    "TotalFine": 5
+  },
+  {
+    "MemberName": "Omar Mahmoud",
+    "Email": "omar.mahmoud@example.com",
+    "Phone": "01010000003",
+    "Password": "123456",
+    "IsAdmin": 0,
+    "TotalFine": 2
+  },
+  {
+    "MemberName": "Khaled Adel",
+    "Email": "khaled.adel@example.com",
+    "Phone": "01010000004",
+    "Password": "123456",
+    "IsAdmin": 0,
+    "TotalFine": 1
+  },
+  {
+    "MemberName": "Youssef Ibrahim",
+    "Email": "youssef.ibrahim@example.com",
+    "Phone": "01010000005",
+    "Password": "123456",
+    "IsAdmin": 0,
+    "TotalFine": 0
+  },
+  {
+    "MemberName": "Hassan Tarek",
+    "Email": "hassan.tarek@example.com",
+    "Phone": "01010000006",
+    "Password": "123456",
+    "IsAdmin": 0,
+    "TotalFine": 3
+  },
+  {
+    "MemberName": "Mostafa Kamal",
+    "Email": "mostafa.kamal@example.com",
+    "Phone": "01010000007",
+    "Password": "123456",
+    "IsAdmin": 0,
+    "TotalFine": 4
+  },
+  {
+    "MemberName": "Ibrahim Sayed",
+    "Email": "ibrahim.sayed@example.com",
+    "Phone": "01010000008",
+    "Password": "123456",
+    "IsAdmin": 0,
+    "TotalFine": 0
+  },
+  {
+    "MemberName": "Tamer Reda",
+    "Email": "tamer.reda@example.com",
+    "Phone": "01010000009",
+    "Password": "123456",
+    "IsAdmin": 0,
+    "TotalFine": 2.5
+  },
+  {
+    "MemberName": "Ehab Lotfy",
+    "Email": "ehab.lotfy@example.com",
+    "Phone": "01010000010",
+    "Password": "123456",
+    "IsAdmin": 0,
+    "TotalFine": 0
+  },
+  {
+    "MemberName": "Amr Fathy",
+    "Email": "amr.fathy@example.com",
+    "Phone": "01010000011",
+    "Password": "123456",
+    "IsAdmin": 0,
+    "TotalFine": 6
+  },
+  {
+    "MemberName": "Karim Nabil",
+    "Email": "karim.nabil@example.com",
+    "Phone": "01010000012",
+    "Password": "123456",
+    "IsAdmin": 0,
+    "TotalFine": 0
+  },
+  {
+    "MemberName": "Hossam Maged",
+    "Email": "hossam.maged@example.com",
+    "Phone": "01010000013",
+    "Password": "123456",
+    "IsAdmin": 0,
+    "TotalFine": 1
+  },
+  {
+    "MemberName": "Ayman Samir",
+    "Email": "ayman.samir@example.com",
+    "Phone": "01010000014",
+    "Password": "123456",
+    "IsAdmin": 0,
+    "TotalFine": 3
+  },
+  {
+    "MemberName": "Ramy Atef",
+    "Email": "ramy.atef@example.com",
+    "Phone": "01010000015",
+    "Password": "123456",
+    "IsAdmin": 0,
+    "TotalFine": 0
+  },
+  {
+    "MemberName": "Sherif Gamal",
+    "Email": "sherif.gamal@example.com",
+    "Phone": "01010000016",
+    "Password": "123456",
+    "IsAdmin": 0,
+    "TotalFine": 4
+  },
+  {
+    "MemberName": "Walid Hassan",
+    "Email": "walid.hassan@example.com",
+    "Phone": "01010000017",
+    "Password": "123456",
+    "IsAdmin": 0,
+    "TotalFine": 5
+  },
+  {
+    "MemberName": "Adel Mansour",
+    "Email": "adel.mansour@example.com",
+    "Phone": "01010000018",
+    "Password": "123456",
+    "IsAdmin": 0,
+    "TotalFine": 0
+  },
+  {
+    "MemberName": "Fady Medhat",
+    "Email": "fady.medhat@example.com",
+    "Phone": "01010000019",
+    "Password": "123456",
+    "IsAdmin": 0,
+    "TotalFine": 2
+  },
+  {
+    "MemberName": "Nader Fawzy",
+    "Email": "nader.fawzy@example.com",
+    "Phone": "01010000020",
+    "Password": "123456",
+    "IsAdmin": 0,
+    "TotalFine": 0
+  }
+]

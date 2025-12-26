@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LibraryPro - Books Catalog</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="../Home Page/index.html" class="logo">
+                    <i class="fas fa-book"></i> LibraryPro
+                </a>
+                <ul class="nav-links">
+                    <li><a href="../Home Page/index.html">Home</a></li>
+                    <li><a href="#" class="active">Books</a></li>
+                    <li><a href="../My Borrowed & Reservations/index.html">My Books</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="auth-buttons" id="authButtons">
+                    <!-- Will be populated by JavaScript -->
+                </div>
+                <div class="user-menu" id="userMenu" style="display: none;">
+                    <div class="user-dropdown">
+                        <button class="user-btn" id="userBtn">
+                            <i class="fas fa-user-circle"></i>
+                            <span id="userName">User</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="dropdown-content">
+                            <a href="#"><i class="fas fa-user"></i> My Profile</a>
+                            <a href="../My Borrowed & Reservations/index.html"><i class="fas fa-book"></i> My Books</a>
+                            <a href="#"><i class="fas fa-cog"></i> Settings</a>
+                            <div class="dropdown-divider"></div>
+                            <a href="#" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                        </div>
+                    </div>
+                </div>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <div class="container main-container">
+            <!-- Sidebar - Now more on the left -->
+            <aside class="sidebar">
+                <div class="sidebar-card">
+                    <div class="sidebar-header">
+                        <h3><i class="fas fa-filter"></i> Filter by Category</h3>
+                        <button class="btn-clear" id="clearCategory">
+                            Clear All
+                        </button>
+                    </div>
+                    <div class="categories-list" id="categoriesList">
+                        <!-- Categories will be loaded here -->
+                        <div class="loading-categories">
+                            <i class="fas fa-spinner fa-spin"></i>
+                            <p>Loading categories...</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sidebar-card">
+                    <div class="sidebar-header">
+                        <h3><i class="fas fa-chart-pie"></i> Library Stats</h3>
+                    </div>
+                    <div class="sidebar-stats">
+                        <div class="stat-item">
+                            <div class="stat-icon">
+                                <i class="fas fa-book"></i>
+                            </div>
+                            <div class="stat-info">
+                                <span class="stat-label">Total Books</span>
+                                <span class="stat-value" id="sidebarTotalBooks">50</span>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-icon">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <div class="stat-info">
+                                <span class="stat-label">Available Now</span>
+                                <span class="stat-value" id="sidebarAvailableBooks">179</span>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="stat-info">
+                                <span class="stat-label">Active Users</span>
+                                <span class="stat-value">5,000+</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sidebar-help">
+                    <i class="fas fa-lightbulb"></i>
+                    <p>Tip: Use categories to quickly find books you're interested in</p>
+                </div>
+            </aside>
+
+            <!-- Main Content Area -->
+            <div class="content-area">
+                <!-- Page Header -->
+                <div class="page-header">
+                    <h1><i class="fas fa-book-open"></i> Books Catalog</h1>
+                    <p class="page-subtitle">Discover thousands of books from our collection</p>
+                </div>
+
+                <!-- Search and Filter -->
+                <div class="search-filter-card">
+                    <div class="search-container">
+                        <div class="search-wrapper">
+                            <i class="fas fa-search search-icon"></i>
+                            <input type="text" 
+                                   id="searchInput" 
+                                   class="search-input"
+                                   placeholder="Search by title, author, or keyword...">
+                            <button id="clearSearch" class="search-clear" title="Clear search">
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </div>
+                        <div class="filter-wrapper">
+                            <div class="filter-group">
+                                <i class="fas fa-sort filter-icon"></i>
+                                <select id="sortSelect" class="filter-select">
+                                    <option value="">Sort by</option>
+                                    <option value="title">Title (A-Z)</option>
+                                    <option value="title-desc">Title (Z-A)</option>
+                                    <option value="author">Author (A-Z)</option>
+                                    <option value="author-desc">Author (Z-A)</option>
+                                    <option value="available">Most Available</option>
+                                </select>
+                            </div>
+                            <button id="resetFilters" class="btn btn-secondary">
+                                <i class="fas fa-redo"></i> Reset All
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Stats -->
+                <div class="quick-stats">
+                    <div class="stat-card">
+                        <div class="stat-content">
+                            <div class="stat-icon">
+                                <i class="fas fa-book"></i>
+                            </div>
+                            <div class="stat-details">
+                                <h3 id="totalBooks">50</h3>
+                                <p>Total Books</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-content">
+                            <div class="stat-icon">
+                                <i class="fas fa-copy"></i>
+                            </div>
+                            <div class="stat-details">
+                                <h3 id="totalCopies">179</h3>
+                                <p>Total Copies</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-content">
+                            <div class="stat-icon">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <div class="stat-details">
+                                <h3 id="availableCopies">179</h3>
+                                <p>Available Now</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Books Section -->
+                <div class="books-section">
+                    <div class="section-header">
+                        <div class="section-title">
+                            <h2><i class="fas fa-list"></i> Available Books</h2>
+                            <span class="books-count" id="booksCount">50 books found</span>
+                        </div>
+                        <div class="view-options">
+                            <span class="view-label">View:</span>
+                            <button class="view-btn active" data-view="grid">
+                                <i class="fas fa-th-large"></i>
+                            </button>
+                            <button class="view-btn" data-view="list">
+                                <i class="fas fa-list"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Books Grid - 4 books per row -->
+                    <div class="books-grid" id="booksGrid">
+                        <!-- Books will be loaded here -->
+                        <div class="loading">
+                            <i class="fas fa-spinner fa-spin"></i>
+                            <p>Loading books from library...</p>
+                        </div>
+                    </div>
+
+                    <!-- Pagination -->
+                    <div class="pagination" id="pagination">
+                        <!-- Pagination will be loaded here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>LibraryPro</h3>
+                    <p>Your digital gateway to thousands of books and resources.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="../Home Page/index.html">Home</a></li>
+                        <li><a href="#" class="active">Books Catalog</a></li>
+                        <li><a href="../My Borrowed & Reservations/index.html">My Books</a></li>
+                        <li><a href="../Login Page/index.html">Login</a></li>
+                        <li><a href="../Register Page/index.html">Register</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Alexandria University</li>
+                        <li><i class="fas fa-phone"></i> +20 123 456 7890</li>
+                        <li><i class="fas fa-envelope"></i> info@librarypro.edu</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 8AM-6PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 LibraryPro. All rights reserved. | Faculty of Computers and Data Science - Alexandria University</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

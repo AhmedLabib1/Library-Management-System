@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LibraryPro - Book Details</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="../Home Page/index.html" class="logo">
+                    <i class="fas fa-book"></i> LibraryPro
+                </a>
+                <ul class="nav-links">
+                    <li><a href="../Home Page/index.html">Home</a></li>
+                    <li><a href="../Books List/index.html">Books</a></li>
+                    <li><a href="../My Borrowed & Reservations/index.html">My Books</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="auth-buttons" id="authButtons">
+                    <!-- Will be populated by JavaScript -->
+                </div>
+                <div class="user-menu" id="userMenu" style="display: none;">
+                    <div class="user-dropdown">
+                        <button class="user-btn" id="userBtn">
+                            <i class="fas fa-user-circle"></i>
+                            <span id="userName">User</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="dropdown-content">
+                            <a href="#"><i class="fas fa-user"></i> My Profile</a>
+                            <a href="../My Borrowed & Reservations/index.html"><i class="fas fa-book"></i> My Books</a>
+                            <a href="#"><i class="fas fa-cog"></i> Settings</a>
+                            <div class="dropdown-divider"></div>
+                            <a href="#" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                        </div>
+                    </div>
+                </div>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-content">
+            <i class="fas fa-spinner fa-spin"></i>
+            <p>Loading book details...</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <div class="container">
+            <!-- Breadcrumb -->
+            <div class="breadcrumb">
+                <a href="../Home Page/index.html"><i class="fas fa-home"></i> Home</a>
+                <i class="fas fa-chevron-right"></i>
+                <a href="../Books List/index.html">Books Catalog</a>
+                <i class="fas fa-chevron-right"></i>
+                <span id="bookTitleBreadcrumb">Book Details</span>
+            </div>
+
+            <!-- Book Details Section -->
+            <div class="book-details-section" id="bookDetailsSection">
+                <!-- Content will be loaded by JavaScript -->
+            </div>
+
+            <!-- Reservation Info Section -->
+            <div class="reservation-info-section" id="reservationInfoSection" style="display: none;">
+                <div class="section-header">
+                    <h2><i class="fas fa-calendar-check"></i> Your Reservation</h2>
+                    <p>Your reservation details for this book</p>
+                </div>
+                <div class="reservation-details" id="reservationDetails">
+                    <!-- Reservation details will be loaded here -->
+                </div>
+            </div>
+
+            <!-- Similar Books Section -->
+            <div class="similar-books-section" id="similarBooksSection" style="display: none;">
+                <div class="section-header">
+                    <h2><i class="fas fa-book-open"></i> Similar Books</h2>
+                    <p>Other books you might be interested in</p>
+                </div>
+                <div class="similar-books-grid" id="similarBooksGrid">
+                    <!-- Similar books will be loaded here -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>LibraryPro</h3>
+                    <p>Your digital gateway to thousands of books and resources.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="../Home Page/index.html">Home</a></li>
+                        <li><a href="../Books List/index.html">Books Catalog</a></li>
+                        <li><a href="../My Borrowed & Reservations/index.html">My Books</a></li>
+                        <li><a href="../Login Page/index.html">Login</a></li>
+                        <li><a href="../Register Page/index.html">Register</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Alexandria University</li>
+                        <li><i class="fas fa-phone"></i> +20 123 456 7890</li>
+                        <li><i class="fas fa-envelope"></i> info@librarypro.edu</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 8AM-6PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 LibraryPro. All rights reserved. | Faculty of Computers and Data Science - Alexandria University</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <div class="toast-content">
+            <i class="fas fa-check-circle" id="toastIcon"></i>
+            <div class="toast-message">
+                <strong id="toastTitle">Success</strong>
+                <p id="toastMessage">Operation completed successfully</p>
+            </div>
+            <button class="toast-close" id="toastClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Confirmation Modal -->
+    <div class="modal" id="confirmationModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitle">Confirm Action</h3>
+                <button class="modal-close" id="modalClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <p id="modalMessage">Are you sure you want to proceed?</p>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" id="modalCancel">Cancel</button>
+                <button class="btn" id="modalConfirm">Confirm</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

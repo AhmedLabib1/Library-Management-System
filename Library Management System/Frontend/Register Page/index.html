@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - LibraryPro</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="../Home Page/index.html" class="logo">
+                    <i class="fas fa-book"></i>LibraryPro
+                </a>
+                <div class="nav-links">
+                    <a href="../Home Page/index.html">Home</a>
+                    <a href="../Home Page/index.html#features">Features</a>
+                    <a href="../Home Page/index.html#how-it-works">How It Works</a>
+                    <a href="../Home Page/index.html#contact">Contact</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Register Section -->
+    <section class="register-section">
+        <div class="container">
+            <div class="register-container">
+                <div class="register-header">
+                    <h1>Create Your Account</h1>
+                    <p>Join LibraryPro and start your reading journey today</p>
+                </div>
+
+                <form id="registerForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name" class="required">Full Name</label>
+                            <input type="text" id="name" class="form-control" placeholder="Enter your full name" required>
+                            <div class="error-message" id="nameError"></div>
+                        </div>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="email" class="required">Email Address</label>
+                        <input type="email" id="email" class="form-control" placeholder="Enter your email address" required>
+                        <div class="error-message" id="emailError"></div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" class="form-control" placeholder="Optional">
+                            <div class="error-message" id="phoneError"></div>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="password" class="required">Password</label>
+                            <input type="password" id="password" class="form-control" placeholder="Create a password" required>
+                            <div id="passwordStrength" class="password-strength"></div>
+                            <div class="error-message" id="passwordError"></div>
+                        </div>
+                        <div class="form-group">
+                            <label for="confirmPassword" class="required">Confirm Password</label>
+                            <input type="password" id="confirmPassword" class="form-control" placeholder="Confirm your password" required>
+                            <div class="error-message" id="confirmPasswordError"></div>
+                        </div>
+                    </div>
+
+                    <div class="terms">
+                        <div class="terms-checkbox">
+                            <input type="checkbox" id="terms" required>
+                            <label for="terms" class="required">I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a></label>
+                            <div class="error-message" id="termsError"></div>
+                        </div>
+                        <div class="terms-checkbox">
+                            <input type="checkbox" id="newsletter">
+                            <label for="newsletter">Subscribe to library updates and newsletters</label>
+                        </div>
+                        <p class="terms-text">By creating an account, you agree to follow library rules and return books on time. Late returns may result in fines.</p>
+                    </div>
+
+                    <button type="submit" class="btn" id="submitBtn">
+                        <span id="submitText">Create Account</span>
+                        <div class="spinner" id="submitSpinner" style="display: none;">
+                            <i class="fas fa-spinner fa-spin"></i>
+                        </div>
+                    </button>
+
+                    <div class="success-message" id="successMessage">
+                        <i class="fas fa-check-circle"></i> Registration successful! Redirecting to login...
+                    </div>
+
+                    <div class="error-message" id="apiError" style="display: none; margin-top: 20px;"></div>
+
+                    <div class="divider">
+                        <span>Already have an account?</span>
+                    </div>
+
+                    <div class="login-link">
+                        Already registered? <a href="../Login Page/index.html">Sign in here</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>LibraryPro</h3>
+                    <p>Simple library management for modern readers</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="../Home Page/index.html">Home</a></li>
+                        <li><a href="../Home Page/index.html#features">Features</a></li>
+                        <li><a href="../Home Page/index.html#how-it-works">How It Works</a></li>
+                        <li><a href="../Login Page/index.html">Login</a></li>
+                        <li><a href="index.html">Register</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact</h3>
+                    <ul class="footer-links">
+                        <li>Alexandria University</li>
+                        <li>Email: info@librarypro.edu</li>
+                        <li>Phone: +20 123 456 7890</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 LibraryPro. Faculty of Computers and Data Science - Alexandria University</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

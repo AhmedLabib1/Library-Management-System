@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="admin-dashboard.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="logo">
+            <i class="fa-solid fa-book-open-reader"></i>
+            <span>Library Admin</span>
+        </div>
+        <nav>
+            <a href="admin-dashboard.html" class="active">
+                <i class="fa-solid fa-chart-line"></i> Dashboard
+            </a>
+            <a href="../Manage-Books-Page/manage-books.html">
+                <i class="fa-solid fa-books"></i> Manage Books
+            </a>
+            <a href="../Manage-Borrows-Reservations-Page/manage-borrows-reservations.html">
+                <i class="fa-solid fa-repeat"></i> Borrows & Reservations
+            </a>
+            <a href="#" onclick="logout()" class="logout">
+                <i class="fa-solid fa-right-from-bracket"></i> Logout
+            </a>
+        </nav>
+    </aside>
+
+    <main class="main">
+        <header class="header">
+            <h1 class="page-title">Admin Dashboard</h1>
+            <p class="welcome-text">Welcome back! Here's what's happening in your library today.</p>
+        </header>
+
+        <!-- Stats Grid -->
+        <section class="stats">
+            <div class="stat blue">
+                <div class="stat-icon"><i class="fa-solid fa-book"></i></div>
+                <div>
+                    <p>Total Books</p>
+                    <h3 id="totalBooks">0</h3>
+                </div>
+            </div>
+            <div class="stat green">
+                <div class="stat-icon"><i class="fa-solid fa-users"></i></div>
+                <div>
+                    <p>Total Members</p>
+                    <h3 id="totalMembers">0</h3>
+                </div>
+            </div>
+            <div class="stat orange">
+                <div class="stat-icon"><i class="fa-solid fa-book-open"></i></div>
+                <div>
+                    <p>Currently Borrowed</p>
+                    <h3 id="borrowedCount">0</h3>
+                </div>
+            </div>
+            <div class="stat purple">
+                <div class="stat-icon"><i class="fa-solid fa-calendar-check"></i></div>
+                <div>
+                    <p>Active Reservations</p>
+                    <h3 id="reservationCount">0</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cards Grid -->
+        <div class="grid">
+            <!-- Recent Borrows -->
+            <div class="card">
+                <div class="card-header">
+                    <h2><i class="fa-solid fa-clock-rotate-left"></i> Recent Borrows</h2>
+                </div>
+                <div id="recentBorrows" class="card-content">Loading...</div>
+            </div>
+
+            <!-- Overdue Books -->
+            <div class="card">
+                <div class="card-header">
+                    <h2><i class="fa-solid fa-triangle-exclamation"></i> Overdue Books</h2>
+                </div>
+                <div id="overdueBooks" class="card-content">No overdue books</div>
+            </div>
+
+            <!-- Most Popular Books -->
+            <div class="card">
+                <div class="card-header">
+                    <h2><i class="fa-solid fa-fire"></i> Most Borrowed Books</h2>
+                </div>
+                <div id="popularBooks" class="card-content">Loading...</div>
+            </div>
+        </div>
+    </main>
+
+    <script src="admin-dashboard.js"></script>
+</body>
+</html>

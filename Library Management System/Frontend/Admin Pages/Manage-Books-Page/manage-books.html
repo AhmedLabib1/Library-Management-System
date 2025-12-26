@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Books - Library Admin</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="manage-books.css">
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <div class="logo">
+            <i class="fa-solid fa-book-open-reader"></i>
+            <span>Library Admin</span>
+        </div>
+        <nav>
+            <a href="../Admin-Dashboard-Page/admin-dashboard.html" class="nav-item">
+                <i class="fa-solid fa-chart-line"></i> Dashboard
+            </a>
+            <a href="manage-books.html" class="nav-item active">
+                <i class="fa-solid fa-books"></i> Manage Books
+            </a>
+            <a href="../Manage-Borrows-Reservations-Page/manage-borrows-reservations.html" class="nav-item">
+                <i class="fa-solid fa-repeat"></i> Borrows & Reservations
+            </a>
+            <a href="#" class="nav-item logout" onclick="handleLogout()">
+                <i class="fa-solid fa-right-from-bracket"></i> Logout
+            </a>
+        </nav>
+    </div>
+
+    <div class="main-content">
+        <div class="container">
+            <header class="page-header">
+                <div>
+                    <h1 class="page-title">Manage Books</h1>
+                    <p class="page-subtitle">Add, edit, or remove books from your library collection</p>
+                </div>
+                <button class="add-btn" onclick="openModal()">
+                    <i class="fa-solid fa-plus"></i> Add New Book
+                </button>
+            </header>
+
+            <!-- Search & Filters -->
+            <div class="filters-bar">
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="searchInput" placeholder="Search by title or author..." onkeyup="applyFilters()">
+                </div>
+
+                <select id="filterAuthor" onchange="applyFilters()">
+                    <option value="">All Authors</option>
+                </select>
+
+                <select id="filterCopies" onchange="applyFilters()">
+                    <option value="">All Copies</option>
+                    <option value="1">1+ Copies</option>
+                    <option value="5">5+ Copies</option>
+                    <option value="10">10+ Copies</option>
+                </select>
+            </div>
+
+            <!-- Books Table -->
+            <div class="table-container">
+                <table class="books-table">
+                    <thead>
+                        <tr>
+                            <th>Title</th>
+                            <th>Author</th>
+                            <th>Category</th>
+                            <th>Copies</th>
+                            <th>Borrowed</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="booksTableBody"></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal -->
+    <div id="bookModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitle">Add New Book</h3>
+                <button class="close-btn" onclick="closeModal()">×</button>
+            </div>
+
+            <div class="form-grid">
+                <div class="form-group">
+                    <label>Book Title <span class="required">*</span></label>
+                    <input type="text" id="bookTitle" placeholder="e.g. The Great Gatsby">
+                </div>
+
+                <div class="form-group">
+                    <label>Author Name <span class="required">*</span></label>
+                    <input type="text" id="bookAuthor" placeholder="e.g. F. Scott Fitzgerald">
+                </div>
+
+                <div class="form-group">
+                    <label>Category</label>
+                    <input type="text" id="bookCategory" placeholder="e.g. Classic Literature">
+                </div>
+
+                <div class="form-group">
+                    <label>Number of Copies</label>
+                    <input type="number" id="bookCopies" min="1" placeholder="Default: 1">
+                </div>
+            </div>
+
+            <div class="modal-actions">
+                <button id="saveBtn" class="btn-primary">Save Book</button>
+                <button class="btn-secondary" onclick="closeModal()">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="manage-books.js"></script>
+</body>
+</html>

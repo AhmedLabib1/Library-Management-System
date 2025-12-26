@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LibraryPro - My Books</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="../Home Page/index.html" class="logo">
+                    <i class="fas fa-book"></i> LibraryPro
+                </a>
+                <ul class="nav-links">
+                    <li><a href="../Home Page/index.html">Home</a></li>
+                    <li><a href="../Books List/index.html">Books</a></li>
+                    <li><a href="../My Borrowed & Reservations/index.html" class="active">My Books</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="auth-buttons" id="authButtons">
+                    <!-- Will be populated by JavaScript -->
+                </div>
+                <div class="user-menu" id="userMenu" style="display: none;">
+                    <div class="user-dropdown">
+                        <button class="user-btn" id="userBtn">
+                            <i class="fas fa-user-circle"></i>
+                            <span id="userName">User</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="dropdown-content">
+                            <a href="#"><i class="fas fa-user"></i> My Profile</a>
+                            <a href="../My Borrowed & Reservations/index.html"><i class="fas fa-book"></i> My Books</a>
+                            <a href="#"><i class="fas fa-cog"></i> Settings</a>
+                            <div class="dropdown-divider"></div>
+                            <a href="#" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                        </div>
+                    </div>
+                </div>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-content">
+            <i class="fas fa-spinner fa-spin"></i>
+            <p>Loading your books...</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <div class="container">
+            <!-- Breadcrumb -->
+            <div class="breadcrumb">
+                <a href="../Home Page/index.html"><i class="fas fa-home"></i> Home</a>
+                <i class="fas fa-chevron-right"></i>
+                <span>My Books</span>
+            </div>
+
+            <!-- Page Header -->
+            <div class="page-header">
+                <h1><i class="fas fa-book-open"></i> My Library</h1>
+                <p>Manage your borrowed books and reservations</p>
+            </div>
+
+            <!-- Stats Cards -->
+            <div class="stats-grid" id="statsGrid">
+                <!-- Stats will be loaded by JavaScript -->
+            </div>
+
+            <!-- Tabs -->
+            <div class="tabs-container">
+                <div class="tabs">
+                    <button class="tab-btn active" data-tab="borrowed">
+                        <i class="fas fa-book"></i> Borrowed Books
+                        <span class="tab-count" id="borrowedCount">0</span>
+                    </button>
+                    <button class="tab-btn" data-tab="reservations">
+                        <i class="fas fa-calendar-check"></i> Reservations
+                        <span class="tab-count" id="reservedCount">0</span>
+                    </button>
+                    <button class="tab-btn" data-tab="history">
+                        <i class="fas fa-history"></i> History
+                        <span class="tab-count" id="historyCount">0</span>
+                    </button>
+                </div>
+
+                <!-- Borrowed Books Tab -->
+                <div class="tab-content active" id="borrowedTab">
+                    <div class="tab-header">
+                        <h2><i class="fas fa-book"></i> Currently Borrowed</h2>
+                        <p>Books you have borrowed from the library</p>
+                    </div>
+                    
+                    <div class="books-container" id="borrowedBooksContainer">
+                        <!-- Borrowed books will be loaded here -->
+                    </div>
+                    
+                    <div class="empty-state" id="emptyBorrowed" style="display: none;">
+                        <i class="fas fa-book-open"></i>
+                        <h3>No Borrowed Books</h3>
+                        <p>You haven't borrowed any books yet. Browse our collection to find something interesting!</p>
+                        <a href="../Books List/index.html" class="btn btn-primary">
+                            <i class="fas fa-search"></i> Browse Books
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Reservations Tab -->
+                <div class="tab-content" id="reservationsTab">
+                    <div class="tab-header">
+                        <h2><i class="fas fa-calendar-check"></i> Active Reservations</h2>
+                        <p>Books you have reserved for future borrowing</p>
+                    </div>
+                    
+                    <div class="books-container" id="reservationsContainer">
+                        <!-- Reservations will be loaded here -->
+                    </div>
+                    
+                    <div class="empty-state" id="emptyReservations" style="display: none;">
+                        <i class="fas fa-calendar-times"></i>
+                        <h3>No Active Reservations</h3>
+                        <p>You don't have any active reservations. Reserve a book to ensure you get it next!</p>
+                        <a href="../Books List/index.html" class="btn btn-primary">
+                            <i class="fas fa-search"></i> Browse Books
+                        </a>
+                    </div>
+                </div>
+
+                <!-- History Tab -->
+                <div class="tab-content" id="historyTab">
+                    <div class="tab-header">
+                        <h2><i class="fas fa-history"></i> Borrowing History</h2>
+                        <p>Your previous borrows and returns</p>
+                    </div>
+                    
+                    <div class="history-container" id="historyContainer">
+                        <!-- History will be loaded here -->
+                    </div>
+                    
+                    <div class="empty-state" id="emptyHistory" style="display: none;">
+                        <i class="fas fa-history"></i>
+                        <h3>No History Available</h3>
+                        <p>Your borrowing history will appear here once you start borrowing books.</p>
+                        <a href="../Books List/index.html" class="btn btn-primary">
+                            <i class="fas fa-book"></i> Start Borrowing
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>LibraryPro</h3>
+                    <p>Your digital gateway to thousands of books and resources.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="../Home Page/index.html">Home</a></li>
+                        <li><a href="../Books List/index.html">Books Catalog</a></li>
+                        <li><a href="../My Borrowed & Reservations/index.html">My Books</a></li>
+                        <li><a href="../Login Page/index.html">Login</a></li>
+                        <li><a href="../Register Page/index.html">Register</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Alexandria University</li>
+                        <li><i class="fas fa-phone"></i> +20 123 456 7890</li>
+                        <li><i class="fas fa-envelope"></i> info@librarypro.edu</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 8AM-6PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 LibraryPro. All rights reserved. | Faculty of Computers and Data Science - Alexandria University</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <div class="toast-content">
+            <i class="fas fa-check-circle" id="toastIcon"></i>
+            <div class="toast-message">
+                <strong id="toastTitle">Success</strong>
+                <p id="toastMessage">Operation completed successfully</p>
+            </div>
+            <button class="toast-close" id="toastClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Confirmation Modal -->
+    <div class="modal" id="confirmationModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitle">Confirm Action</h3>
+                <button class="modal-close" id="modalClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <p id="modalMessage">Are you sure you want to proceed?</p>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" id="modalCancel">Cancel</button>
+                <button class="btn" id="modalConfirm">Confirm</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Return Modal -->
+    <div class="modal" id="returnModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-undo"></i> Return Book</h3>
+                <button class="modal-close" id="returnModalClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <p id="returnModalMessage">Are you sure you want to return this book?</p>
+                <div class="book-preview" id="returnBookPreview">
+                    <!-- Book preview will be loaded here -->
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" id="returnModalCancel">Cancel</button>
+                <button class="btn btn-success" id="returnModalConfirm">Confirm Return</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cancel Reservation Modal -->
+    <div class="modal" id="cancelReservationModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-calendar-times"></i> Cancel Reservation</h3>
+                <button class="modal-close" id="cancelReservationModalClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <p id="cancelReservationModalMessage">Are you sure you want to cancel this reservation?</p>
+                <div class="book-preview" id="cancelReservationBookPreview">
+                    <!-- Book preview will be loaded here -->
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" id="cancelReservationModalCancel">Keep Reservation</button>
+                <button class="btn btn-danger" id="cancelReservationModalConfirm">Cancel Reservation</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

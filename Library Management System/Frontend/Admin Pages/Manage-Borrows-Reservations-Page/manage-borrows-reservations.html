@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Borrows & Reservations - Library Admin</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="manage-borrows-reservations.css">
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <div class="logo">
+            <i class="fa-solid fa-book-open-reader"></i>
+            <span>Library Admin</span>
+        </div>
+        <nav>
+            <a href="../Admin-Dashboard-Page/admin-dashboard.html" class="nav-item">
+                <i class="fa-solid fa-chart-line"></i> Dashboard
+            </a>
+            <a href="../Manage-Books-Page/manage-books.html" class="nav-item">
+                <i class="fa-solid fa-books"></i> Manage Books
+            </a>
+            <a href="manage-borrows-reservations.html" class="nav-item active">
+                <i class="fa-solid fa-repeat"></i> Borrows & Reservations
+            </a>
+            <a href="#" class="nav-item logout" onclick="handleLogout()">
+                <i class="fa-solid fa-right-from-bracket"></i> Logout
+            </a>
+        </nav>
+    </div>
+
+    <div class="main-content">
+        <div class="container">
+            <header class="page-header">
+                <div>
+                    <h1 class="page-title">Borrows & Reservations</h1>
+                    <p class="page-subtitle">Manage active borrows and pending reservations</p>
+                </div>
+            </header>
+
+            <!-- Tabs -->
+            <div class="tabs">
+                <button class="tab-btn active" onclick="showTab('borrowed')">
+                    <i class="fa-solid fa-book-open"></i> Active Borrows
+                </button>
+                <button class="tab-btn" onclick="showTab('reserved')">
+                    <i class="fa-solid fa-calendar-check"></i> Reservations
+                </button>
+            </div>
+
+            <!-- Search -->
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="searchInput" placeholder="Search by member name or book title..." onkeyup="applySearch()">
+            </div>
+
+            <!-- Borrowed Books Tab -->
+            <div id="borrowedTab" class="tab-content">
+                <div class="table-container">
+                    <table class="records-table">
+                        <thead>
+                            <tr>
+                                <th>Member</th>
+                                <th>Book Title</th>
+                                <th>Borrowed On</th>
+                                <th>Due Date</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="borrowedBody"></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Reservations Tab -->
+            <div id="reservedTab" class="tab-content" style="display:none;">
+                <div class="table-container">
+                    <table class="records-table">
+                        <thead>
+                            <tr>
+                                <th>Member</th>
+                                <th>Book Title</th>
+                                <th>Reserved On</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="reservedBody"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="manage-borrows-reservations.js"></script>
+</body>
+</html>

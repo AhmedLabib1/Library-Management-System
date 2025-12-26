@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - LibraryPro</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="../Home Page/index.html" class="logo">
+                    <i class="fas fa-book"></i>LibraryPro
+                </a>
+                <div class="nav-links">
+                    <a href="../Home Page/index.html">Home</a>
+                    <a href="../Home Page/index.html#features">Features</a>
+                    <a href="../Home Page/index.html#how-it-works">How It Works</a>
+                    <a href="../Home Page/index.html#contact">Contact</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Login Section -->
+    <section class="login-section">
+        <div class="container">
+            <div class="login-container">
+                <div class="login-header">
+                    <h1>Welcome Back</h1>
+                    <p>Sign in to your LibraryPro account</p>
+                </div>
+
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label for="email" class="required">Email Address</label>
+                        <input type="email" id="email" class="form-control" placeholder="Enter your email" required>
+                        <div class="error-message" id="emailError"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password" class="required">Password</label>
+                        <div class="password-input-container">
+                            <input type="password" id="password" class="form-control" placeholder="Enter your password" required>
+                            <button type="button" class="toggle-password" id="togglePassword">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                        <div class="error-message" id="passwordError"></div>
+                    </div>
+
+                    <div class="form-options">
+                        <div class="remember-me">
+                            <input type="checkbox" id="remember">
+                            <label for="remember">Remember me</label>
+                        </div>
+                        <a href="#" class="forgot-password">Forgot password?</a>
+                    </div>
+
+                    <button type="submit" class="btn" id="submitBtn">
+                        <span id="submitText">Sign In</span>
+                        <div class="spinner" id="submitSpinner" style="display: none;">
+                            <i class="fas fa-spinner fa-spin"></i>
+                        </div>
+                    </button>
+
+                    <div class="error-message" id="apiError" style="display: none; margin-top: 20px;"></div>
+
+                    <div class="divider">
+                        <span>New to LibraryPro?</span>
+                    </div>
+
+                    <div class="register-link">
+                        Don't have an account? <a href="../Register Page/index.html">Create one here</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>LibraryPro</h3>
+                    <p>Simple library management for modern readers</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="../Home Page/index.html">Home</a></li>
+                        <li><a href="../Home Page/index.html#features">Features</a></li>
+                        <li><a href="../Home Page/index.html#how-it-works">How It Works</a></li>
+                        <li><a href="index.html">Login</a></li>
+                        <li><a href="../Register Page/index.html">Register</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact</h3>
+                    <ul class="footer-links">
+                        <li>Alexandria University</li>
+                        <li>Email: info@librarypro.edu</li>
+                        <li>Phone: +20 123 456 7890</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 LibraryPro. Faculty of Computers and Data Science - Alexandria University</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,356 @@
+[
+  {
+    "BookName": "The Silent Forest",
+    "BorrowCount": 0,
+    "AuthorName": "John Milton",
+    "NumberOfCopies": 5,
+    "Category": "Fiction"
+  },
+  {
+    "BookName": "Whispers of Time",
+    "BorrowCount": 0,
+    "AuthorName": "Emily Carter",
+    "NumberOfCopies": 3,
+    "Category": "Fiction"
+  },
+  {
+    "BookName": "Lost in the City",
+    "BorrowCount": 0,
+    "AuthorName": "Adam Knight",
+    "NumberOfCopies": 4,
+    "Category": "Fiction"
+  },
+  {
+    "BookName": "The Golden Path",
+    "BorrowCount": 0,
+    "AuthorName": "Laura White",
+    "NumberOfCopies": 2,
+    "Category": "Fiction"
+  },
+  {
+    "BookName": "Beyond the Horizon",
+    "BorrowCount": 0,
+    "AuthorName": "Patrick Green",
+    "NumberOfCopies": 3,
+    "Category": "Fiction"
+  },
+  {
+    "BookName": "Voices in the Wind",
+    "BorrowCount": 0,
+    "AuthorName": "Sarah Collins",
+    "NumberOfCopies": 6,
+    "Category": "Fiction"
+  },
+  {
+    "BookName": "Nightfall Rising",
+    "BorrowCount": 0,
+    "AuthorName": "Henry Blake",
+    "NumberOfCopies": 2,
+    "Category": "Fiction"
+  },
+  {
+    "BookName": "Shadows of the Past",
+    "BorrowCount": 0,
+    "AuthorName": "Mia Sanders",
+    "NumberOfCopies": 3,
+    "Category": "Fiction"
+  },
+  {
+    "BookName": "The Last Promise",
+    "BorrowCount": 0,
+    "AuthorName": "Robert Gray",
+    "NumberOfCopies": 4,
+    "Category": "Fiction"
+  },
+  {
+    "BookName": "Endless Dreams",
+    "BorrowCount": 0,
+    "AuthorName": "Nora James",
+    "NumberOfCopies": 5,
+    "Category": "Fiction"
+  },
+
+  {
+    "BookName": "The Quantum World",
+    "BorrowCount": 0,
+    "AuthorName": "Dr. Alan Pierce",
+    "NumberOfCopies": 3,
+    "Category": "Science"
+  },
+  {
+    "BookName": "Journey Through Space",
+    "BorrowCount": 0,
+    "AuthorName": "Lisa Morgan",
+    "NumberOfCopies": 4,
+    "Category": "Science"
+  },
+  {
+    "BookName": "Inside the Atom",
+    "BorrowCount": 0,
+    "AuthorName": "Dr. Steven Clark",
+    "NumberOfCopies": 2,
+    "Category": "Science"
+  },
+  {
+    "BookName": "The Human Body Explained",
+    "BorrowCount": 0,
+    "AuthorName": "Karen Hill",
+    "NumberOfCopies": 6,
+    "Category": "Science"
+  },
+  {
+    "BookName": "Microbiology Basics",
+    "BorrowCount": 0,
+    "AuthorName": "Dr. Michael Ross",
+    "NumberOfCopies": 3,
+    "Category": "Science"
+  },
+  {
+    "BookName": "Forces of Nature",
+    "BorrowCount": 0,
+    "AuthorName": "George Wilson",
+    "NumberOfCopies": 5,
+    "Category": "Science"
+  },
+  {
+    "BookName": "Evolution and Genetics",
+    "BorrowCount": 0,
+    "AuthorName": "Julia Parker",
+    "NumberOfCopies": 3,
+    "Category": "Science"
+  },
+  {
+    "BookName": "The Solar System Guide",
+    "BorrowCount": 0,
+    "AuthorName": "Chris Daniels",
+    "NumberOfCopies": 4,
+    "Category": "Science"
+  },
+  {
+    "BookName": "Physics for Beginners",
+    "BorrowCount": 0,
+    "AuthorName": "Brian Adams",
+    "NumberOfCopies": 2,
+    "Category": "Science"
+  },
+  {
+    "BookName": "Chemical Reactions 101",
+    "BorrowCount": 0,
+    "AuthorName": "Emily Richards",
+    "NumberOfCopies": 5,
+    "Category": "Science"
+  },
+
+  {
+    "BookName": "Ancient Civilizations",
+    "BorrowCount": 0,
+    "AuthorName": "David Thompson",
+    "NumberOfCopies": 3,
+    "Category": "History"
+  },
+  {
+    "BookName": "World War Chronicles",
+    "BorrowCount": 0,
+    "AuthorName": "Mark Stevens",
+    "NumberOfCopies": 4,
+    "Category": "History"
+  },
+  {
+    "BookName": "The Egyptian Pharaohs",
+    "BorrowCount": 0,
+    "AuthorName": "Dr. Samir Hassan",
+    "NumberOfCopies": 5,
+    "Category": "History"
+  },
+  {
+    "BookName": "Medieval Europe",
+    "BorrowCount": 0,
+    "AuthorName": "Anna Keller",
+    "NumberOfCopies": 2,
+    "Category": "History"
+  },
+  {
+    "BookName": "The Rise of Empires",
+    "BorrowCount": 0,
+    "AuthorName": "Richard Long",
+    "NumberOfCopies": 3,
+    "Category": "History"
+  },
+  {
+    "BookName": "The Silk Road",
+    "BorrowCount": 0,
+    "AuthorName": "Helen Carter",
+    "NumberOfCopies": 4,
+    "Category": "History"
+  },
+  {
+    "BookName": "Revolutionary Leaders",
+    "BorrowCount": 0,
+    "AuthorName": "Peter Collins",
+    "NumberOfCopies": 3,
+    "Category": "History"
+  },
+  {
+    "BookName": "The Ottoman Empire",
+    "BorrowCount": 0,
+    "AuthorName": "Dr. Ayman Youssef",
+    "NumberOfCopies": 5,
+    "Category": "History"
+  },
+  {
+    "BookName": "Modern World History",
+    "BorrowCount": 0,
+    "AuthorName": "Sarah Mitchell",
+    "NumberOfCopies": 4,
+    "Category": "History"
+  },
+  {
+    "BookName": "Lost Kingdoms",
+    "BorrowCount": 0,
+    "AuthorName": "John Barrett",
+    "NumberOfCopies": 6,
+    "Category": "History"
+  },
+
+  {
+    "BookName": "Introduction to AI",
+    "BorrowCount": 0,
+    "AuthorName": "Dr. Alan Morris",
+    "NumberOfCopies": 4,
+    "Category": "Technology"
+  },
+  {
+    "BookName": "Web Development Basics",
+    "BorrowCount": 0,
+    "AuthorName": "Nina Roberts",
+    "NumberOfCopies": 5,
+    "Category": "Technology"
+  },
+  {
+    "BookName": "Networking Essentials",
+    "BorrowCount": 0,
+    "AuthorName": "James Watson",
+    "NumberOfCopies": 3,
+    "Category": "Technology"
+  },
+  {
+    "BookName": "Cloud Computing Guide",
+    "BorrowCount": 0,
+    "AuthorName": "Laura Green",
+    "NumberOfCopies": 2,
+    "Category": "Technology"
+  },
+  {
+    "BookName": "Cybersecurity 101",
+    "BorrowCount": 0,
+    "AuthorName": "Chris Morgan",
+    "NumberOfCopies": 4,
+    "Category": "Technology"
+  },
+  {
+    "BookName": "Programming in Python",
+    "BorrowCount": 0,
+    "AuthorName": "Michael Stone",
+    "NumberOfCopies": 5,
+    "Category": "Technology"
+  },
+  {
+    "BookName": "Data Structures Simplified",
+    "BorrowCount": 0,
+    "AuthorName": "Lisa Turner",
+    "NumberOfCopies": 3,
+    "Category": "Technology"
+  },
+  {
+    "BookName": "Machine Learning Guide",
+    "BorrowCount": 0,
+    "AuthorName": "Mark Spencer",
+    "NumberOfCopies": 4,
+    "Category": "Technology"
+  },
+  {
+    "BookName": "Understanding Databases",
+    "BorrowCount": 0,
+    "AuthorName": "Erik Daniels",
+    "NumberOfCopies": 2,
+    "Category": "Technology"
+  },
+  {
+    "BookName": "Modern Software Engineering",
+    "BorrowCount": 0,
+    "AuthorName": "Sarah Stone",
+    "NumberOfCopies": 6,
+    "Category": "Technology"
+  },
+
+  {
+    "BookName": "Poems of the Heart",
+    "BorrowCount": 0,
+    "AuthorName": "Mary Walters",
+    "NumberOfCopies": 5,
+    "Category": "Literature"
+  },
+  {
+    "BookName": "Modern Short Stories",
+    "BorrowCount": 0,
+    "AuthorName": "Daniel Reed",
+    "NumberOfCopies": 3,
+    "Category": "Literature"
+  },
+  {
+    "BookName": "Classic Tales",
+    "BorrowCount": 0,
+    "AuthorName": "Helen Morris",
+    "NumberOfCopies": 4,
+    "Category": "Literature"
+  },
+  {
+    "BookName": "Romantic Verses",
+    "BorrowCount": 0,
+    "AuthorName": "Nora Blake",
+    "NumberOfCopies": 6,
+    "Category": "Literature"
+  },
+  {
+    "BookName": "Epic Legends",
+    "BorrowCount": 0,
+    "AuthorName": "Robert Hale",
+    "NumberOfCopies": 2,
+    "Category": "Literature"
+  },
+  {
+    "BookName": "Drama and Dreams",
+    "BorrowCount": 0,
+    "AuthorName": "Susan Perry",
+    "NumberOfCopies": 5,
+    "Category": "Literature"
+  },
+  {
+    "BookName": "Stories of Old",
+    "BorrowCount": 0,
+    "AuthorName": "Edward Miles",
+    "NumberOfCopies": 3,
+    "Category": "Literature"
+  },
+  {
+    "BookName": "The Poet's Mind",
+    "BorrowCount": 0,
+    "AuthorName": "Anna Davis",
+    "NumberOfCopies": 4,
+    "Category": "Literature"
+  },
+  {
+    "BookName": "Modern Poetry",
+    "BorrowCount": 0,
+    "AuthorName": "Olivia Hart",
+    "NumberOfCopies": 5,
+    "Category": "Literature"
+  },
+  {
+    "BookName": "Legends Reimagined",
+    "BorrowCount": 0,
+    "AuthorName": "Tom Phillips",
+    "NumberOfCopies": 6,
+    "Category": "Literature"
+  }
+]
